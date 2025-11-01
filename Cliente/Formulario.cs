@@ -13,13 +13,19 @@ namespace Cliente
 
         private void aceptar_Click(object sender, EventArgs e)
         {
-            string respuesta = client.SendRequest(this.nombreCaja.Text + ";" + (this.validador.Checked ? "S" : "N"));
-            string plaza = respuesta.Split(';')[0];
-            string error = respuesta.Split(';')[1];
+            string respuesta = client.SendRequest(Xml.XmlParser.GenerarPaqueteXmlRequest(nombreCaja.Text, validador.Checked));
+            int slot;
+            string error = Xml.XmlParser.ProcesarXmlResponse(respuesta, out slot);
 
 
-            this.plazaAsignada.Text = plaza;
-            this.errorCaja.Text = error;
+            if (slot >= 0)
+            {
+                this.plazaAsignada.Text = slot.ToString();               
+            } else
+            {
+                this.plazaAsignada.Text = "";
+            }
+                this.errorCaja.Text = error;
         }
     }
 }

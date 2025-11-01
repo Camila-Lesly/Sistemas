@@ -15,3 +15,7 @@ C:\Users\Camila\source\repos\Sistemas\Cliente\obj\Debug\net8.0-windows\Cliente.p
 C:\Users\Camila\source\repos\Sistemas\Cliente\obj\Debug\net8.0-windows\Cliente.genruntimeconfig.cache
 C:\Users\Camila\source\repos\Sistemas\Cliente\obj\Debug\net8.0-windows\ref\Cliente.dll
 C:\Users\Camila\source\repos\Sistemas\Cliente\obj\Debug\net8.0-windows\Cliente.Formulario.resources
+C:\Users\Camila\Source\Repos\Sistemas\Cliente\bin\Debug\net8.0-windows\Xml.dll
+C:\Users\Camila\Source\Repos\Sistemas\Cliente\bin\Debug\net8.0-windows\Xml.pdb
+C:\Users\Camila\Source\Repos\Sistemas\Cliente\obj\Debug\net8.0-windows\Cliente.csproj.AssemblyReference.cache
+C:\Users\Camila\Source\Repos\Sistemas\Cliente\obj\Debug\net8.0-windows\Cliente.csproj.Up2Date

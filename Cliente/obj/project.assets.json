@@ -1,11 +1,30 @@
 {
   "version": 3,
   "targets": {
-    "net8.0-windows7.0": {}
+    "net8.0-windows7.0": {
+      "Xml/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/Xml.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Xml.dll": {}
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "Xml/1.0.0": {
+      "type": "project",
+      "path": "../Xml/Xml.csproj",
+      "msbuildProject": "../Xml/Xml.csproj"
+    }
+  },
   "projectFileDependencyGroups": {
-    "net8.0-windows7.0": []
+    "net8.0-windows7.0": [
+      "Xml >= 1.0.0"
+    ]
   },
   "packageFolders": {
     "C:\\Users\\Camila\\.nuget\\packages\\": {},
@@ -14,11 +33,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Camila\\source\\repos\\Sistemas\\Cliente\\Cliente.csproj",
+      "projectUniqueName": "C:\\Users\\Camila\\Source\\Repos\\Sistemas\\Cliente\\Cliente.csproj",
       "projectName": "Cliente",
-      "projectPath": "C:\\Users\\Camila\\source\\repos\\Sistemas\\Cliente\\Cliente.csproj",
+      "projectPath": "C:\\Users\\Camila\\Source\\Repos\\Sistemas\\Cliente\\Cliente.csproj",
       "packagesPath": "C:\\Users\\Camila\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Camila\\source\\repos\\Sistemas\\Cliente\\obj\\",
+      "outputPath": "C:\\Users\\Camila\\Source\\Repos\\Sistemas\\Cliente\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -38,7 +57,11 @@
       "frameworks": {
         "net8.0-windows7.0": {
           "targetAlias": "net8.0-windows",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\Camila\\Source\\Repos\\Sistemas\\Xml\\Xml.csproj": {
+              "projectPath": "C:\\Users\\Camila\\Source\\Repos\\Sistemas\\Xml\\Xml.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

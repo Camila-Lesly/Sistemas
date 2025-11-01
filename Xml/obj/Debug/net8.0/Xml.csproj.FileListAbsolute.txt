@@ -1,0 +1,12 @@
+C:\Users\Camila\source\repos\Sistemas\Xml\bin\Debug\net8.0\Xml.deps.json
+C:\Users\Camila\source\repos\Sistemas\Xml\bin\Debug\net8.0\Xml.dll
+C:\Users\Camila\source\repos\Sistemas\Xml\bin\Debug\net8.0\Xml.pdb
+C:\Users\Camila\source\repos\Sistemas\Xml\obj\Debug\net8.0\Xml.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Camila\source\repos\Sistemas\Xml\obj\Debug\net8.0\Xml.AssemblyInfoInputs.cache
+C:\Users\Camila\source\repos\Sistemas\Xml\obj\Debug\net8.0\Xml.AssemblyInfo.cs
+C:\Users\Camila\source\repos\Sistemas\Xml\obj\Debug\net8.0\Xml.csproj.CoreCompileInputs.cache
+C:\Users\Camila\source\repos\Sistemas\Xml\obj\Debug\net8.0\Xml.sourcelink.json
+C:\Users\Camila\source\repos\Sistemas\Xml\obj\Debug\net8.0\Xml.dll
+C:\Users\Camila\source\repos\Sistemas\Xml\obj\Debug\net8.0\refint\Xml.dll
+C:\Users\Camila\source\repos\Sistemas\Xml\obj\Debug\net8.0\Xml.pdb
+C:\Users\Camila\source\repos\Sistemas\Xml\obj\Debug\net8.0\ref\Xml.dll
