@@ -63,6 +63,16 @@
         "build": {
           "buildTransitive/net8.0/_._": {}
         }
+      },
+      "Xml/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/Xml.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Xml.dll": {}
+        }
       }
     }
   },
@@ -162,11 +172,17 @@
         "system.security.cryptography.protecteddata.nuspec",
         "useSharedDesignerContext.txt"
       ]
+    },
+    "Xml/1.0.0": {
+      "type": "project",
+      "path": "../Xml/Xml.csproj",
+      "msbuildProject": "../Xml/Xml.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net8.0": [
-      "System.Configuration.ConfigurationManager >= 9.0.10"
+      "System.Configuration.ConfigurationManager >= 9.0.10",
+      "Xml >= 1.0.0"
     ]
   },
   "packageFolders": {
@@ -176,11 +192,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Camila\\source\\repos\\Sistemas\\Servidor\\Servidor.csproj",
+      "projectUniqueName": "C:\\Users\\Camila\\Source\\Repos\\Sistemas\\Servidor\\Servidor.csproj",
       "projectName": "Servidor",
-      "projectPath": "C:\\Users\\Camila\\source\\repos\\Sistemas\\Servidor\\Servidor.csproj",
+      "projectPath": "C:\\Users\\Camila\\Source\\Repos\\Sistemas\\Servidor\\Servidor.csproj",
       "packagesPath": "C:\\Users\\Camila\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Camila\\source\\repos\\Sistemas\\Servidor\\obj\\",
+      "outputPath": "C:\\Users\\Camila\\Source\\Repos\\Sistemas\\Servidor\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -200,7 +216,11 @@
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\Camila\\Source\\Repos\\Sistemas\\Xml\\Xml.csproj": {
+              "projectPath": "C:\\Users\\Camila\\Source\\Repos\\Sistemas\\Xml\\Xml.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

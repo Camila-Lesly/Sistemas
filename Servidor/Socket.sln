@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Servidor", "Servidor.csproj
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cliente", "..\Cliente\Cliente.csproj", "{13F4BE24-E323-4A16-A3AB-83EF09D161E3}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Xml", "..\Xml\Xml.csproj", "{7EEE91C7-8ACC-4DE1-8440-C83B43956787}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{13F4BE24-E323-4A16-A3AB-83EF09D161E3}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{13F4BE24-E323-4A16-A3AB-83EF09D161E3}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{13F4BE24-E323-4A16-A3AB-83EF09D161E3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7EEE91C7-8ACC-4DE1-8440-C83B43956787}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7EEE91C7-8ACC-4DE1-8440-C83B43956787}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7EEE91C7-8ACC-4DE1-8440-C83B43956787}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7EEE91C7-8ACC-4DE1-8440-C83B43956787}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

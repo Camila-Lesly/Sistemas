@@ -33,8 +33,9 @@ namespace Servidor
             string requestData = data.ToString();
             // Console.WriteLine("Recibido: {0}", requestData);
 
-            string name = requestData.Split(';')[0];
-            bool hasCharger = requestData.Split(';')[1] == "S";
+            string name;
+            bool hasCharger;
+            Xml.XmlParser.ProcesarXmlRequest(requestData,out name, out hasCharger);
 
             string response = "";
             int slot = -1;
@@ -44,7 +45,7 @@ namespace Servidor
                 slot = Parking.ReserveElectricSlot(name);
                 if (slot == -1)
                 {
-                    response = ";No hay plazas eléctricas disponibles";
+                   response = Xml.XmlParser.GenerarPaqueteXmlResponseError( "No hay plazas eléctricas disponibles");
                 }
             }
             else
@@ -53,13 +54,13 @@ namespace Servidor
                 slot = Parking.ReserveNormalSlot(name);
                 if (slot == -1)
                 {
-                    response = ";No hay plazas normales disponibles";
+                    response = Xml.XmlParser.GenerarPaqueteXmlResponseError("No hay plazas normales disponibles");
                 }
             }
 
             if (response == "")
             {
-                response = slot.ToString() + ";";
+                response = Xml.XmlParser.GenerarPaqueteXmlResponse(name, hasCharger, slot);
             }
 
             Byte[] msg = System.Text.Encoding.UTF8.GetBytes(response);
